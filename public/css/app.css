@@ -1,0 +1,359 @@
+@font-face {
+    font-family: "HaboroSans-Norm";
+    src: url("../Fonts/Haboro_Sans/fd4c7656-90a9-427c-986d-8fbdcacf98a1.eot?#iefix");
+    src: url("../Fonts/Haboro_Sans/fd4c7656-90a9-427c-986d-8fbdcacf98a1.eot?#iefix") format("eot"),
+        url("../Fonts/Haboro_Sans/10bb579d-f792-4dd9-bc5e-9f10eee44233.woff2") format("woff2"),
+        url("../Fonts/Haboro_Sans/ee3cc89b-f374-40a0-acab-4321715ade87.woff") format("woff"),
+        url("../Fonts/Haboro_Sans/93807370-1585-4520-b6ec-bd391a028db1.ttf") format("truetype");
+}
+
+html body {
+    font-family: HaboroSans-Norm;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.45;
+    margin: 0;
+    text-align: left;
+    color: #828b8d;
+    background-color: #fcfcfc;
+}
+
+.header-navbar.navbar-brand-center .navbar-header {
+    left: 70px;
+}
+
+.bg-primary {
+    background-color: #fff !important;
+}
+
+.header-navbar {
+    font-family: HaboroSans-Norm;
+    min-height: 5rem;
+}
+
+.header-navbar.navbar-brand-center .navbar-header {
+    left: 45px;
+}
+
+.navbar-brand img {
+    height: 50px;
+    margin-top: -20px;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color: #828b8d;
+    font-weight: normal
+}
+
+.navbar-dark .navbar-nav .nav-link:hover,
+.navbar-dark .navbar-nav .nav-link:focus {
+    color: #033139;
+}
+
+.header-navbar .navbar-container ul.nav-link-top a {
+    border-left: 1px solid #bac2c4;
+    padding: 10px !important;
+}
+
+.avatar {
+    width: 80px;
+    margin-top: -5px;
+}
+
+.avatar img {
+    width: auto;
+    max-width: none;
+    height: 45px;
+}
+
+.header-navbar .navbar-container ul.nav-link-top a.noborder {
+    border-left: none;
+}
+
+.card {
+    margin-bottom: 1.875rem;
+    border: none;
+    -webkit-box-shadow: 0 1.5px 10px 0 rgba(0, 0, 0, 0.02);
+    box-shadow: 0 1.5px 10px 0 rgba(0, 0, 0, 0.02);
+    background-color: #ffffff;
+    /* border-radius: 21px; */
+    border-radius: inherit;
+}
+
+form fieldset {
+    margin-left: 10%;
+    width: 90%;
+}
+
+form .form-control {
+    border: 0;
+    border-bottom: 1px solid #AAB5B7;
+    font-size: 15px;
+    font-family: HaboroSans-Norm;
+    font-weight: normal;
+    font-style: normal;
+    line-height: 1.31;
+    color: #828b8d;
+    padding-top: 17px;
+    display: inline-block;
+    width: 75%;
+    margin-left: 20px;
+}
+
+form input.form-control {
+    color: #828b8d;
+}
+
+
+.login-card .card-title img {
+    width: 120px
+}
+
+.login-card .card-subtitle {
+    font-family: HaboroSans-Norm;
+    font-size: 40px;
+    font-weight: bold;
+    font-style: normal;
+    font-stretch: normal;
+    line-height: 1.31;
+    letter-spacing: normal;
+    text-align: center;
+    color: #033139;
+}
+
+.login-card form fieldset {
+    margin-left: 20%;
+    width: 60%;
+}
+
+.login-card form .form-control {
+    border: 0;
+    border-bottom: 1px solid #d4d4d4;
+    font-size: 15px;
+    font-family: HaboroSans-Norm;
+    font-weight: normal;
+    font-style: normal;
+    line-height: 1.31;
+    color: #828b8d;
+    padding-top: 17px;
+    border-radius: 0;
+}
+
+.login-card form input.form-control {
+    color: #828b8d;
+}
+
+.login-card .text-muted {
+    color: #828b8d !important;
+    font-weight: normal;
+    margin: 40px 0 20px 0;
+}
+
+.login-card form .form-control::placeholder {
+    font-weight: normal;
+    font-size: 13px
+}
+
+.btn-link {
+    font-weight: 400;
+    color: #828b8d;
+    background-color: transparent;
+}
+
+.btn-link:hover {
+    text-decoration: none;
+    color: #033139;
+    border-color: transparent;
+    background-color: transparent;
+}
+
+.btn-primary {
+    object-fit: contain;
+    border-radius: 2.5px;
+    border-color: #032329 !important;
+    background-color: #032329 !important;
+    font-family: HaboroSans-Norm;
+    font-size: 14px;
+    font-weight: normal;
+    font-style: normal;
+    font-stretch: normal;
+    line-height: 1.63;
+    letter-spacing: normal;
+    text-align: left;
+    color: #ffffff;
+    padding: 0.3rem 2rem;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+    color: #fff !important;
+    border-color: #032329 !important;
+    background-color: #032329 !important;
+}
+
+.btn-default {
+    object-fit: contain;
+    border-radius: 2.5px;
+    border-color: #032329 !important;
+    background-color: transparent !important;
+    font-family: HaboroSans-Norm;
+    font-size: 14px;
+    font-weight: normal;
+    font-style: normal;
+    font-stretch: normal;
+    line-height: 1.63;
+    letter-spacing: normal;
+    text-align: left;
+    color: #032329;
+    padding: 0.3rem 2rem;
+}
+
+.btn-outline-primary {
+    object-fit: contain;
+    border-radius: 2.5px;
+    border-color: #032329 !important;
+    background-color: transparent !important;
+    font-family: HaboroSans-Norm;
+    font-size: 14px;
+    font-weight: normal;
+    font-style: normal;
+    font-stretch: normal;
+    line-height: 1.63;
+    letter-spacing: normal;
+    text-align: left;
+    color: #032329;
+    padding: 0.3rem 1.5rem;
+
+
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:active {
+    color: #032329 !important;
+    border-color: #032329;
+    background-color: #ffffff;
+}
+
+.btn-danger {
+    object-fit: contain;
+    border-radius: 2.5px;
+    font-family: HaboroSans-Norm;
+    font-size: 14px;
+    font-weight: normal;
+    font-style: normal;
+    font-stretch: normal;
+    line-height: 1.63;
+    letter-spacing: normal;
+    text-align: left;
+    padding: 0.3rem 1rem;
+}
+
+td.actions {
+    text-align: right
+}
+
+.has-icon-left .form-control-position {
+    right: auto;
+    left: inherit;
+    font-size: 15px;
+    font-family: HaboroSans-Norm;
+    letter-spacing: normal;
+    color: #828b8d;
+}
+
+body.vertical-compact-menu .main-menu,
+body.vertical-compact-menu .vertical-overlay-menu.menu-hide .main-menu,
+.vertical-overlay-menu.menu-hide body.vertical-compact-menu .main-menu {
+    width: 112px;
+}
+
+.header-navbar.navbar-shadow {
+    -webkit-box-shadow: 0 1.5px 10px 0 rgba(0, 0, 0, 0.05);
+    box-shadow: 0 1.5px 10px 0 rgba(0, 0, 0, 0.05);
+}
+
+.vertical-compact-menu .main-menu .navigation>li>a>i {
+    font-size: 1rem;
+}
+
+.main-menu.menu-shadow {
+    -webkit-box-shadow: 0 1.5px 10px 0 rgba(0, 0, 0, 0.05);
+    box-shadow: 0 1.5px 10px 0 rgba(0, 0, 0, 0.05);
+}
+
+.main-menu.menu-light .navigation>li {
+    padding: 0;
+    border-bottom: solid 0.5px #707070;
+}
+
+.footer img {
+    height: 25px;
+}
+
+.footer .footer-copyright {
+    font-size: 12px;
+    color: #acc1c6 !important;
+}
+
+.header-navbar.navbar-brand-center .page-title {
+    left: 145px;
+}
+
+.header-navbar.navbar-brand-center .page-title h1 {
+    font-family: HaboroSans-Norm;
+    font-size: 30px;
+    font-weight: bold;
+    font-style: normal;
+    font-stretch: normal;
+    line-height: 1.32;
+    letter-spacing: normal;
+    color: #033139;
+}
+
+.content-header {
+    margin: 0 0 20px;
+}
+
+.btn-center {
+    margin: 0 auto;
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .login-card .card-subtitle {
+        font-size: 13px;
+    }
+    .hash-col{
+        display: none;
+    }
+}
+
+@media (max-width: 1024px) {
+    .login-card form fieldset {
+        margin-left: 0;
+        width: 100%;
+    }
+}
+
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus input:-webkit-autofill,
+textarea:-webkit-autofill,
+textarea:-webkit-autofill:hover textarea:-webkit-autofill:focus,
+select:-webkit-autofill,
+select:-webkit-autofill:hover,
+select:-webkit-autofill:focus {
+    -webkit-box-shadow: 0 0 0 50px white inset;
+}
+
+.form-control:disabled,
+.form-control[readonly] {
+    background-color: transparent !important;
+}
+
+.login-card input:focus,
+.login-card input:read-only {
+    background-color: transparent !important;
+}
